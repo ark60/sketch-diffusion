@@ -896,13 +896,6 @@ MIT License - Free to use, modify, and distribute.
 
 ---
 
-## 📞 Contact
-
-- **GitHub Issues:** [Report bugs or request features](https://github.com/yourusername/sketch-diffusion/issues)
-- **Email:** your.email@example.com
-
----
-
 <div align="center">
 
 **Built with ❤️ using PyTorch and Jupyter**
